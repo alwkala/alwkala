@@ -14,8 +14,7 @@
 [![GitHub Organization](https://img.shields.io/badge/GitHub-alwkala-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alwkala)
 [![NPM Organization](https://img.shields.io/badge/NPM-@alwkala-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/org/alwkala)
 [![License](https://img.shields.io/badge/License-MIT%20%2F%20Commercial-blue?style=for-the-badge)](https://github.com/alwkala)
-[![Hugging Face](https://img.shields.io/badge/Hugging_Face-alwkala-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000000)](https://huggingface.co/alwkala)
-<p align="center">
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-alwkala-181717?style=for-the-badge&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/alwkala)<p align="center">
   <b>الوكالة الرقمية</b> — استوديو هندسي متخصص في تطوير البرمجيات السيادية، أنظمة الذكاء الاصطناعي المستقلة،<br>
   وهندسة الواجهات وحزم المطورين فائقة الأداء من مصر إلى العالم.
 </p>
